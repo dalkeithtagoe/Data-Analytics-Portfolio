@@ -1,20 +1,16 @@
-# Airbnb Listings Analysis (Tableau)
+Airbnb Listings Analysis
 
-## Project Overview
+#Project Overview
 
 This project explores Airbnb listing data using Tableau to uncover pricing trends, neighbourhood performance, and customer review patterns.
 
 The dashboard enables users to interactively explore the Airbnb marketplace through dynamic visualizations.
 
----
-
 ## Business Objective
 
 To understand how location, pricing, and customer reviews influence Airbnb listings and support data-driven decision-making.
 
----
-
-## Dashboard Features
+#Dashboard Features
 
 - Interactive Filters
 - Dynamic Charts
@@ -22,18 +18,14 @@ To understand how location, pricing, and customer reviews influence Airbnb listi
 - Price Comparisons
 - Review Analysis
 
----
-
-## Key Findings
+#Key Findings
 
 - Listing prices vary considerably across neighbourhoods.
 - Some neighbourhoods contain significantly more Airbnb listings than others.
 - Review patterns provide useful insights into listing performance.
 - Interactive filters allow users to compare locations and identify pricing trends efficiently.
 
----
-
-## Skills Demonstrated
+#Skills Demonstrated
 
 - Tableau Dashboards
 - Data Storytelling
@@ -41,8 +33,5 @@ To understand how location, pricing, and customer reviews influence Airbnb listi
 - Calculated Fields
 - Dashboard Design
 
----
-
-## Tools Used
-
+#Tools Used
 - Tableau
