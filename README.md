@@ -14,7 +14,7 @@ Hi! I'm Dalkeith, a Computer Science student with a strong interest in data anal
 
 ### Tools & Technologies
 - SQL (MySQL)
-- Python (Pandas)
+- Python (Pandas, BeautifulSoup, DataFrames)
 - Microsoft Excel
 - Power BI
 - Tableau
