@@ -41,7 +41,7 @@ Hi! I'm Dalkeith, a Computer Science student with a strong interest in data anal
   - Created an interactive Excel dashboard
   - Visualized key supply chain performance indicators
 
--**Analyst Lab Africa - Week 1: Data Cleaning for ABC Company Limited - Telco Customer Churn Analysis**
+**Analyst Lab Africa - Week 1: Data Cleaning for ABC Company Limited - Telco Customer Churn Analysis**
 - Inspected the Telco Customer Churn dataset.
 - Identified and removed duplicate records.
 - Checked for and handled null and blank values.
