@@ -1,20 +1,16 @@
-# Supply Chain Performance Dashboard (Excel)
+# Supply Chain Performance Dashboard
 
-## Project Overview
+# Project Overview
 
 This project analyzes supply chain performance using Microsoft Excel.
 
 The dashboard summarizes key metrics including revenue, products sold, and category performance, allowing users to monitor overall business performance through interactive visualizations.
 
----
-
-## Business Objective
+# Business Objective
 
 To identify the highest-performing product categories and provide insights that support inventory planning and sales decision-making.
 
----
-
-## Dashboard Features
+# Dashboard Features
 
 - KPI Cards
 - Pivot Tables
@@ -22,9 +18,7 @@ To identify the highest-performing product categories and provide insights that 
 - Interactive Dashboard
 - Category Comparisons
 
----
-
-## Key Findings
+# Key Findings
 
 - Skincare generated the highest revenue among all product categories.
 - Skincare also recorded the highest number of products sold.
@@ -32,9 +26,8 @@ To identify the highest-performing product categories and provide insights that 
 - Cosmetics generated the lowest revenue of the three product categories.
 - Overall sales exceeded 46,000 products, generating approximately 577,000 in total revenue.
 
----
 
-## Skills Demonstrated
+# Skills Demonstrated
 
 - Pivot Tables
 - Pivot Charts
@@ -43,8 +36,6 @@ To identify the highest-performing product categories and provide insights that 
 - Excel Functions
 - Business Reporting
 
----
-
-## Tools Used
+# Tools Used
 
 - Microsoft Excel
