@@ -1,5 +1,4 @@
 # Data Analytics Portfolio
-
 Hi! I'm Dalkeith, a Computer Science student with a strong interest in data analytics. This repository showcases projects where I clean, analyze, and visualize data to uncover actionable insights and support data-driven decision-making.
 
 ## 🛠 Skills
@@ -80,6 +79,9 @@ Hi! I'm Dalkeith, a Computer Science student with a strong interest in data anal
   - Identified duplicate records
   - Generated summary statistics
   - Performed initial data inspection and preparation
+ 
+- ### 📚 Python Book Web Scraper
+A Python web scraping project that collects book titles, prices, ratings, availability and URLs from Books to Scrape. Built using Requests and BeautifulSoup for data extraction, with Pandas for organising and exporting the results to CSV. The project also implements pagination to scrape multiple pages automatically.
 
 ## 📫 Contact
 
