@@ -83,6 +83,11 @@ Hi! I'm Dalkeith, a Computer Science student with a strong interest in data anal
 - ### 📚 Python Book Web Scraper
 A Python web scraping project that collects book titles, prices, ratings, availability and URLs from Books to Scrape. Built using Requests and BeautifulSoup for data extraction, with Pandas for organising and exporting the results to CSV. The project also implements pagination to scrape multiple pages automatically.
 
+### Business Insights and Reporting
+
+- ### 🏥 HealthConnect Clinic – Appointment No-Show Analysis (Analyst Lab Africa Week 4)
+A data analytics project focused on understanding and reducing missed patient appointments at HealthConnect Clinic. The project involves analyzing appointment data, identifying factors associated with no-shows, developing KPIs, and creating data-driven recommendations to improve patient attendance and clinic efficiency.
+
 ## 📫 Contact
 
 - LinkedIn - [www.linkedin.com/in/dalkeith-tagoe](http://www.linkedin.com/in/dalkeith-tagoe)
