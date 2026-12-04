@@ -1,4 +1,4 @@
-# Data Professionals Survey Dashboard (Power BI)
+# Data Professionals Survey Dashboard
 
 ## Overview
 
@@ -27,8 +27,6 @@ To transform survey data into an interactive dashboard that provides meaningful 
 
 ## Files
 
-- `Data Professionals Survey.pbix`
+- Data Professionals Survey.pbix
 - Dashboards
-- `README.md`
-
-*"Turning survey data into meaningful career insights through interactive dashboards."*
+- Read me file
