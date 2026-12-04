@@ -128,7 +128,7 @@ A Python web scraping project that collects book titles, prices, ratings, availa
 - Translated dashboard findings into business insights to support management decision-making.
 
 ### Analyst Lab Africa - Week 4 :🏥 HealthConnect Clinic – Appointment No-Show Analysis 
-A data analytics project focused on understanding and reducing missed patient appointments at HealthConnect Clinic. The project involves analyzing appointment data, identifying factors associated with no-shows, developing KPIs, and creating data-driven recommendations to improve patient attendance and clinic efficiency.
+A project focused on understanding and reducing missed patient appointments at HealthConnect Clinic. The project involves analyzing appointment data, identifying factors associated with no-shows, developing KPIs, and creating data-driven recommendations to improve patient attendance and clinic efficiency.
 
 ## 📫 Contact
 
