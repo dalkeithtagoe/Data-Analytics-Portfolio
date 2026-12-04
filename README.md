@@ -48,7 +48,7 @@ Hi! I'm Dalkeith, a Computer Science student with a strong interest in data anal
 - Corrected inconsistent data entries to improve data quality.
 - Prepared the dataset for further analysis using Power BI and Python.
 
-### Analyst Lab Africa - Week 2: Data Cleaning For Superset Dataset
+### Analyst Lab Africa - Week 2: Data Cleaning For Superstore Dataset
 - Inspected the Superstore dataset for data quality issues.
 - Removed duplicate records.
 - Identified and handled null and blank values.
