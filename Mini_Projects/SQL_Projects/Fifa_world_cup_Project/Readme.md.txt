@@ -1,4 +1,4 @@
-# FIFA World Cup Player Analysis (SQL)
+# FIFA World Cup Player Analysis 
 
 ## Project Overview
 
@@ -6,13 +6,9 @@ This project focuses on cleaning and analyzing a FIFA World Cup player dataset u
 
 The dataset contains player information from multiple national teams and includes inconsistencies such as duplicate records, missing values, inconsistent units, and formatting errors. The primary objective was to transform the raw data into a clean dataset before performing exploratory data analysis.
 
----
-
 ## Business Objective
 
 To demonstrate practical SQL skills by cleaning messy data and uncovering meaningful insights from football player statistics.
-
----
 
 ## Dataset Features
 
@@ -42,8 +38,6 @@ The following cleaning tasks were performed:
 - Handled missing values
 - Removed unnecessary spaces
 
----
-
 ## Exploratory Data Analysis
 
 Analysis included:
@@ -55,8 +49,6 @@ Analysis included:
 - Squad Age Distribution
 - Country Rankings
 
----
-
 ## Key Findings
 
 - National teams with higher FIFA ratings generally occupied stronger world rankings.
@@ -65,7 +57,6 @@ Analysis included:
 - Market values varied significantly across countries, reflecting differences in squad strength.
 - Cleaning the dataset greatly improved data consistency and analysis reliability.
 
----
 
 ## Skills Demonstrated
 
@@ -78,12 +69,5 @@ Analysis included:
 - Common Table Expressions
 - Exploratory Data Analysis
 
----
-
 ## Tools Used
-
-- MySQL
-
----
-
-*"Clean data leads to better decisions."*
+-MySQL
